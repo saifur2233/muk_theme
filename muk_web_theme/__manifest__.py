@@ -8,11 +8,10 @@
     'version': '17.0.1.2.1',
     'category': 'Themes/Backend', 
     'license': 'LGPL-3', 
-    'author': 'MuK IT',
-    'website': 'http://www.mukit.at',
-    'live_test_url': 'https://mukit.at/demo',
+    'author': 'Md Saifur Rahman',
+    'website': 'http://www.kendroo.io',
     'contributors': [
-        'Mathias Markl <mathias.markl@mukit.at>',
+        'Md Saifur Rahman <saifur.kendroo.io>',
     ],
     'depends': [
         'muk_web_chatter',
